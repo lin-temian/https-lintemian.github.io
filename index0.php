@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Главная</title>
+	<link href="index.css" rel="stylesheet" type="text/css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg" > <!-- Начало меню -->
+  <div class="container-fluid top-50" >
+    <a class="navbar-brand fs-2 fw-bolder font-monospace" href="#">ремонт<a class="font-monospace navbar-brand fs-2 fw-bolder" style="color: #0d6efd;">сейчас</a></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active fs-5 " aria-current="page" href="#">Главная</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fs-5" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Кликай!
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item fs-5" href="#">Отзывы</a></li>
+            <li><a class="dropdown-item fs-5" href="#">Контакты</a></li>
+            <li><hr class="dropdown-divider fs-5"></li>
+            <li><a class="dropdown-item fs-5" href="https://vk.com/lintemian">Мой ВК</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex row gx-5" role="search">
+      	<div class="container px-4">
+  				<div class="row gx-5">
+    					<div class="col">
+        <button type="button" class="btn btn-dark fw-bold p-auto" data-bs-toggle="modal" data-bs-target="#exampleModal" ><i class="bi bi-envelope-check"></i>  Записаться</button>
+        <button href="tel:+79005614946" class="btn btn-danger fw-bold p-auto"><i class="bi bi-telephone"></i>  +79005614946</button>
+         <button href="" disabled data-bs-toggle="button" autocomplete="off" class="btn btn-success fw-bold p-auto"><i class="bi bi-map"></i> Краснооктябрьская 13</button>
+      </div>
+    </div>
+  </div>
+      </form>
+    </div>
+  </div> <!-- Окно регистрациии!! -->
+  <form method="POST" action="" class="modal fade modal-fullscreen-md-down " id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+	<div class="modal-dialog">
+	  <div class="modal-content">
+		<div class="modal-header  ">
+		  <h5 class="modal-title" id="exampleModalLabel">Регистрация</h5>
+		</div>
+		<div class="modal-body" >
+		  <h5 class="dark fw-weight-bold">Логин</h5> 
+		  <input type="text" name="login" class="form-control" value="логин" required>
+		  <p></p>
+		  <h5 class="dark fw-weight-bold">Пароль</h5> 
+		  <input type="password" name="password" class="form-control" value="пароль" required>
+		</div>
+		<div class="modal-footer">
+		  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+		  <button type="submit" name="myActionName" class="btn btn-primary">Войти</button>
+		</div>
+	  </div>
+	</div>
+  </form>
+</nav>
+
+<!-- Окно запи-пи-ськи!! -->
+<form>
+	<h5 class="dark fw-weight-bold fs-1 mt-5 m-5" style="width: 50%;">Ремонт, обслуживание и гарантия телефонов в Калининграде!</h5> 
+</form>
+<form class="container-fluid mt-5 m-5" style="width: 50%;">
+  <div class="mb-3">
+    <label  for="exampleInputEmail1" class="form-label fs-5 fw-bold">Запись на ремонт!</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">Напишите вашу почту, без ошибок, а то мы вас не найдем :(</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label fw-bold">Пароль</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Срочный ремонт</label>
+  </div>
+  <button type="submit" class="btn btn-primary fs-3 fw-bold"><i class="bi bi-envelope-check"></i> Записаться!</button>
+</form>
+
+ 
+ 
+</body>
+</html>
+
+<?
+
+ $host = 'localhost';
+ $user = 'root';
+ $pass = '';
+ $name = 'blog';
+
+ 
+ $link = mysqli_connect($host, $user, $pass, $name);
+ mysqli_query($link, "SET NAMES 'utf8'");
+
+if (isset($_POST['myActionName']) and (!empty($_POST['password'])) and !empty($_POST['login'])) {
+	
+	$login = $_POST['login'];
+	$password = $_POST['password'];
+
+	$query = "SELECT * FROM User WHERE login= '$login' AND password='$password'";
+	$result = mysqli_query($link, $query);
+	$user = mysqli_fetch_assoc($result);
+
+	if (!empty($user)) {
+		session_start();
+			header('Location: index2.php');
+	} else {
+		echo "Иди в жопу";
+	}
+ }	
+ 
+ 
+
+?>

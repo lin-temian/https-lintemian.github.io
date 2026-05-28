@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64px" height="64px" viewBox="0 0 64 64" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: sketchtool 59.1 (101010) - https://sketch.com -->
+    <title>e2c1b6da-39e8-4482-8594-8bd874aef79a@1.00x</title>
+    <desc>Created with sketchtool.</desc>
+    <g id="Pictograms" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Picto/Contact/Call" fill-rule="nonzero">
+            <path d="M30,0 L60,0 C62.209139,0 64,1.790861 64,4 L64,58 C64,60.209139 62.209139,62 60,62 L30,62 C27.790861,62 26,60.209139 26,58 L26,4 C26,1.790861 27.790861,0 30,0 Z M45,52 C43.3431458,52 42,53.3431458 42,55 C42,56.6568542 43.3431458,58 45,58 C46.6568542,58 48,56.6568542 48,55 C48,53.3431458 46.6568542,52 45,52 Z M32,4 C30.8954305,4 30,4.8954305 30,6 L30,46 C30,47.1045695 30.8954305,48 32,48 L58,48 C59.1045695,48 60,47.1045695 60,46 L60,6 C60,4.8954305 59.1045695,4 58,4 L32,4 Z" id="Shape" fill="#0A179E"></path>
+            <polygon id="Path" fill="#AEA9FF" points="32 6 32 46 58 46 58 6"></polygon>
+        </g>
+    </g>
+</svg>
